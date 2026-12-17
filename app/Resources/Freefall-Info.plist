@@ -10,17 +10,17 @@
 		<string>zh-Hans</string>
 	</array>
 	<key>CFBundleDisplayName</key>
-	<string>Freefall</string>
+	<string>Freefall 中文社区版</string>
 	<key>CFBundleExecutable</key>
 	<string>Freefall</string>
 	<key>CFBundleIconFile</key>
 	<string>AppIcon</string>
 	<key>CFBundleIdentifier</key>
-	<string>ai.freefall.app</string>
+	<string>io.github.questionjie-max.freefall-zh</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>Freefall</string>
+	<string>Freefall 中文社区版</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -46,6 +46,6 @@
 	<key>NSAccessibilityUsageDescription</key>
 	<string>Freefall uses Accessibility to press buttons and type in apps for you, and to stop the moment you touch the mouse or keyboard.</string>
 	<key>NSHumanReadableCopyright</key>
-	<string>MIT License</string>
+	<string>MIT License · 非官方简体中文社区版，基于 walidboulanouar/freefall</string>
 </dict>
 </plist>

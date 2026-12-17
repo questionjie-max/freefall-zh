@@ -277,9 +277,10 @@ KEY_ENV_FOR = {
 }
 
 # Freefall.app: provider names in Settings -> brain vendor. Keys live in the
-# login Keychain (service ai.freefall.app, account = env var name) and reach
-# only the brain the app starts, as that process's environment.
-APP_ID = "ai.freefall.app"
+# login Keychain (service io.github.questionjie-max.freefall-zh, account = env
+# var name) and reach only the brain the app starts, as that process's
+# environment.
+APP_ID = "io.github.questionjie-max.freefall-zh"
 APP_PROVIDERS = {
     "openrouter": "openrouter",
     "openai": "openai",
