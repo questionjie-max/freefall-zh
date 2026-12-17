@@ -142,15 +142,15 @@ public enum BrainLaunch {
     /// What the app says when another program holds the port of the brain it
     /// would start. That program gets no session.
     public static func foreignListenerNote(url: String) -> String {
-        let place = localEndpoint(url).map { "port \($0.port)" } ?? "the brain's port"
-        return "Another program is using \(place), so Freefall did not connect to it. Quit that program, "
-            + "or to use a brain you started yourself, turn off Start the brain automatically in Settings > Brain."
+        let place = localEndpoint(url).map { Lf("port %d", $0.port) } ?? L("the brain's port")
+        return Lf("Another program is using %@, so Freefall did not connect to it. Quit that program, "
+            + "or to use a brain you started yourself, turn off Start the brain automatically in Settings > Brain.", place)
     }
 
     /// What the app says when auto-start is on but the brain it started is
     /// not there to prove itself; it opens no session then.
-    public static let ownBrainMissingNote = "The brain Freefall started is not running, so Freefall did not connect. Retry, "
-        + "or to use a brain you started yourself, turn off Start the brain automatically in Settings > Brain."
+    public static let ownBrainMissingNote = L("The brain Freefall started is not running, so Freefall did not connect. Retry, "
+        + "or to use a brain you started yourself, turn off Start the brain automatically in Settings > Brain.")
 
     /// Constant-time comparison of two proofs.
     public static func proofsMatch(_ a: String, _ b: String) -> Bool {

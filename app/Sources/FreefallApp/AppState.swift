@@ -375,7 +375,7 @@ final class AppState: ObservableObject {
     private var stopAudioWatch: (() -> Void)?
     private var audioGeneration = 0
     private var audioWarningShowing = false
-    static let noAudioWarning = "No microphone audio"
+    static let noAudioWarning = L("No microphone audio")
     var confirmStarted: [String: Date] = [:]
     /// The brain session task and command ids belong to (set on connect).
     var brainSession: String?
@@ -996,8 +996,8 @@ final class AppState: ObservableObject {
     /// No PCM for this long (the warning came at `MicrophoneAudioWatch`'s
     /// 2 s, then 10 s more): the capture is stopped, with a clear message.
     static let micStopAfter: TimeInterval = MicrophoneAudioWatch.defaultTimeout + 10
-    static let liveMicStopped = "Microphone stopped: Live is off"
-    static let talkMicStopped = "Microphone stopped: no sound"
+    static let liveMicStopped = L("Microphone stopped: Live is off")
+    static let talkMicStopped = L("Microphone stopped: no sound")
 
     /// Called while capture is active: warns once no PCM arrived for the
     /// watchdog's timeout, keeps the warning on the pill while the stall goes

@@ -42,10 +42,20 @@ import Testing
             "Blocked for safety": "因安全原因已阻止",
             "Hear": "听见",
             "⌃ control": "⌃ 控制键",
+            "No microphone audio": "没有麦克风音频",
+            "Another agent is acting": "另一个智能体正在操作",
+            "Cannot create the acting lock": "无法创建操作锁",
+            "Screen paused: a password field is focused": "屏幕已暂停：密码框已聚焦",
         ]
         for (key, value) in translations {
             #expect(L10n.text(key, language: "zh-Hans") == value, "\(key)")
         }
+        let place = L10n.formatted("port %d", language: "zh-Hans", arguments: [8765])
+        #expect(place == "端口 8765")
+        let listener = L10n.formatted(
+            "Another program is using %@, so Freefall did not connect to it. Quit that program, or to use a brain you started yourself, turn off Start the brain automatically in Settings > Brain.",
+            language: "zh-Hans", arguments: [place])
+        #expect(listener.contains("端口 8765") && listener.contains("设置 > 大脑"))
     }
 
     @Test func chineseNoticesFitTheOverlayLimit() {
